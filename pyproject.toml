@@ -1,0 +1,7 @@
+[project]
+name = "roast-profile-alignment-lab"
+description = "Small coffee roastery batch record comparison"
+version = "0.1.0"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = []
